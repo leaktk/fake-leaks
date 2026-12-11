@@ -1,0 +1,10 @@
+https://bucket.example.invalid/object?X-Amz-Signature=365ca4056ba93c0426407fc33d096b7cd2699517f82c23402665e7af65f97c0
+https://bucket.example.invalid/object?X-Amz-Signature=365ca4056ba93c0426407fc33d096b7cd2699517f82c23402665e7af65f97c07g
+https://bucket.example.invalid/object?X-Amz-Signature=%3Csignature-value%3E
+https://bucket.example.invalid/object?X-Amz-Security-Token=REPLACE_ME
+https://bucket.example.invalid/object?X-Amz-Security-Token=oQdjaKAUdFRgw%2FqGgIoIIHE4sMtrAtvJYyiurGvO6aGb26V001lZaR5a9kSS3SrVO2n6Fu02f0ZPEzaXo30a9VugZFjgqAIFp5rNTNSpD8MpsP%2FWjoBpuLXOfyaZ7YCycbqJ5xDt6BUrqRZ5SCD%2BVAaawcSveUWudryiWiW8cuWfje48v3aBXCGotLg%3D%21
+https://bucket.example.invalid/object?X-Amz-Credential=AKIAIOSFODNN7EXAMPLE%2F20261101%2Fus-east-1%2Fs3%2Faws4_request
+https://bucket.example.invalid/object?X-Amz-Credential=NOT_AN_ACCESS_KEY%2F20261101%2Fus-east-1%2Fs3%2Faws4_request
+https://bucket.example.invalid/object?X-Amz-Credential=ASIAQWERTYUIOP23ASDF%2F20261101%2Fus-east-1%2Fs3&X-Amz-Signature=%3Csignature-value%3E
+https://bucket.example.invalid/object?custom-X-Amz-Signature=365ca4056ba93c0426407fc33d096b7cd2699517f82c23402665e7af65f97c07
+https://bucket.example.invalid/object/X-Amz-Signature=365ca4056ba93c0426407fc33d096b7cd2699517f82c23402665e7af65f97c07
